@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Berdi | Restaurante en Madrid</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header id="header">
+        <nav class="navbar">
+            <a href="#" class="logo">BERDI<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#experiencia">La Experiencia</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <button class="btn btn-gold open-modal">Reservar</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section (Parallax) -->
+    <section id="inicio" class="hero parallax" style="background-image: url('https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1920&auto=format&fit=crop');">
+        <div class="overlay"></div>
+        <div class="hero-content">
+            <p class="subtitle">ALTA COCINA EN EL CORAZÓN DE MADRID</p>
+            <h1>BERDI</h1>
+            <p class="description">Una fusión sublime de tradición vanguardista y elegancia sensorial.</p>
+            
+            <div class="hero-actions">
+                <button class="btn btn-gold open-modal">
+                    <i class="fa-regular fa-calendar-check"></i> Reservar Mesa
+                </button>
+                <a href="https://t.me/TuBotDeTelegram" target="_blank" class="btn btn-outline">
+                    <i class="fa-brands fa-telegram"></i> Telegram Bot
+                </a>
+                <a href="https://instagram.com/TuPerfilInstagram" target="_blank" class="btn btn-outline">
+                    <i class="fa-brands fa-instagram"></i> Instagram
+                </a>
+            </div>
+        </div>
+        <a href="#experiencia" class="scroll-down">
+            <i class="fa-solid fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- Experiencia Section -->
+    <section id="experiencia" class="section dark-section">
+        <div class="container">
+            <div class="grid-2">
+                <div class="text-block">
+                    <h2>Una Experiencia Gastronómica Unica</h2>
+                    <div class="gold-line"></div>
+                    <p>Ubicados en pleno centro de Madrid, en **Berdi** reinventamos el concepto culinario mediante técnicas de autor y los ingredientes más selectos de la península.</p>
+                    <p>Cada plato cuenta una historia, cada maridaje despierta una emoción. Sumérgete en un entorno íntimo donde el lujo accesible se convierte en recuerdo inolvidable.</p>
+                </div>
+                <div class="img-box">
+                    <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?q=80&w=800&auto=format&fit=crop" alt="Ambiente Berdi">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Parallax Separator -->
+    <section class="parallax divider-parallax" style="background-image: url('https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?q=80&w=1920&auto=format&fit=crop');">
+        <div class="overlay"></div>
+        <div class="divider-content">
+            <h3>"El arte de la cocina es la poesía de los sentidos."</h3>
+        </div>
+    </section>
+
+    <!-- Menú Section -->
+    <section id="menu" class="section">
+        <div class="container text-center">
+            <h2>Nuestra Carta</h2>
+            <div class="gold-line center"></div>
+            
+            <!-- Tabs Menú -->
+            <div class="menu-tabs">
+                <button class="tab-btn active" data-tab="entrantes">Entrantes</button>
+                <button class="tab-btn" data-tab="principales">Principales</button>
+                <button class="tab-btn" data-tab="postres">Postres & Cocteles</button>
+            </div>
+
+            <div class="menu-content">
+                <!-- Entrantes -->
+                <div class="menu-category active" id="entrantes">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Tartar de Atún Rojo con Trufa</h4>
+                                <span class="price">24€</span>
+                            </div>
+                            <p>Aguacate cremoso, vinagreta de sésamo silvestre y perlas de trufa negra.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Jamón Ibérico de Bellota 100%</h4>
+                                <span class="price">28€</span>
+                            </div>
+                            <p>Acompañado de cristal de pan con tomate ahumado al sarmiento.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Principales -->
+                <div class="menu-category" id="principales">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Solomillo de Vaca Vieja</h4>
+                                <span class="price">32€</span>
+                            </div>
+                            <p>Maduración 45 días, cremoso de chirivía y reducción de vino de Madrid.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Lubina Salvaje a la Brasa</h4>
+                                <span class="price">30€</span>
+                            </div>
+                            <p>Sobre velouté de hinojo y suquet confitado de mariscos.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Postres -->
+                <div class="menu-category" id="postres">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Esfera de Cacao Valrhona</h4>
+                                <span class="price">12€</span>
+                            </div>
+                            <p>Rellena de helado de avellana tostada y sopa caliente de chocolate amargo.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Cóctel Signature Berdi Gold</h4>
+                                <span class="price">16€</span>
+                            </div>
+                            <p>Bourbon premium, sirope de oro ahumado, bitter de naranja y hielo tallado.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto / Footer (Parallax Bottom) -->
+    <footer id="contacto" class="footer parallax" style="background-image: url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1920&auto=format&fit=crop');">
+        <div class="overlay"></div>
+        <div class="container footer-content">
+            <h2 class="logo-footer">BERDI</h2>
+            <p><i class="fa-solid fa-location-dot"></i> Calle de Velázquez, Madrid, España</p>
+            <p><i class="fa-solid fa-phone"></i> +34 910 00 00 00</p>
+            
+            <div class="footer-buttons">
+                <button class="btn btn-gold open-modal">
+                    <i class="fa-regular fa-calendar-check"></i> Reservar Ahora
+                </button>
+                <a href="https://instagram.com/TuPerfilInstagram" target="_blank" class="btn btn-social">
+                    <i class="fa-brands fa-instagram"></i> Instagram
+                </a>
+                <a href="https://t.me/TuBotDeTelegram" target="_blank" class="btn btn-social">
+                    <i class="fa-brands fa-telegram"></i> Telegram Bot
+                </a>
+            </div>
+
+            <p class="copyright">&copy; 2026 BERDI Restaurante Madrid. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Modal de Reserva -->
+    <div class="modal" id="reservationModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h3>Reservar en Berdi</h3>
+            <p>Selecciona la fecha y hora para disfrutar de una velada inolvidable.</p>
+            
+            <form id="bookingForm">
+                <div class="form-group">
+                    <input type="text" placeholder="Nombre completo" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Correo electrónico" required>
+                </div>
+                <div class="form-group grid-form">
+                    <input type="date" required>
+                    <input type="time" required>
+                </div>
+                <div class="form-group">
+                    <select required>
+                        <option value="" disabled selected>Número de comensales</option>
+                        <option value="1">1 Comensal</option>
+                        <option value="2">2 Comensales</option>
+                        <option value="4">4 Comensales</option>
+                        <option value="6">+6 (Grupo)</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-gold btn-full">Confirmar Reserva</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
