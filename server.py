@@ -1,7 +1,7 @@
 from fastapi import FastAPI, Depends, HTTPException, status
 from sqlalchemy.orm import Session
 import db.crud as crud
-import schemes as schemas
+import schemas
 import db.database as models
 from db.database import get_db, init_db
 
@@ -9,6 +9,8 @@ from db.database import get_db, init_db
 init_db()
 
 app = FastAPI(title="Berdi Restaurant API")
+
+@app.mount("/", staticFiles(directory='frontend', html=True), name='frontend')
 
 @app.post("/citas/", response_model=schemas.CitaCreate, status_code=status.HTTP_201_CREATED)
 def añadir_cita(cita: schemas.CitaCreate, db: Session = Depends(get_db)):
