@@ -1,19 +1,19 @@
 from fastapi import FastAPI, Depends, HTTPException, status
+from fastapi.staticfiles import StaticFiles
 from sqlalchemy.orm import Session
 import db.crud as crud
 import schemas
-import db.database as models
-from db.database import get_db, init_db
+from db.database import get_db, init_db, Reserva
 
 # Inicializamos la base de datos creando las tablas si no existen
 init_db()
 
 app = FastAPI(title="Berdi Restaurant API")
 
-@app.mount("/", staticFiles(directory='frontend', html=True), name='frontend')
+app.mount("/", StaticFiles(directory='web', html=True), name='frontend')
 
 @app.post("/citas/", response_model=schemas.CitaCreate, status_code=status.HTTP_201_CREATED)
-def añadir_cita(cita: schemas.CitaCreate, db: Session = Depends(get_db)):
+def anadir_cita(cita: schemas.CitaCreate, db: Session = Depends(get_db)):
     """
     Crea una nueva cita recibiendo nombre, fecha_hora y numero_mesa.
     """
@@ -31,9 +31,9 @@ def eliminar_cita(cita: schemas.CitaDelete, db: Session = Depends(get_db)):
     Elimina una cita buscando por numero_mesa y fecha_hora.
     """
     # Buscamos la cita que coincida con la mesa y la hora
-    cita_db = db.query(models.Reserva).filter(
-        models.Reserva.numero_mesa == cita.numero_mesa,
-        models.Reserva.fecha_hora == cita.fecha_hora
+    cita_db = db.query(Reserva).filter(
+        Reserva.numero_mesa == cita.numero_mesa,
+        Reserva.fecha_hora == cita.fecha_hora
     ).first()
     
     if not cita_db:

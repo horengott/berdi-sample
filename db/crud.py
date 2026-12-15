@@ -1,6 +1,6 @@
 from sqlalchemy.orm import Session
 from datetime import datetime
-from database import Reserva
+from db.database import Reserva
 
 def crear_cita(db: Session, nombre: str, fecha_hora: datetime, numero_mesa: int):
     """
